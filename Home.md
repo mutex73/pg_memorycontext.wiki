@@ -1,4 +1,8 @@
+Work is done.
+
 ```
+postgres=# create extension pg_memorycontext;
+CREATE EXTENSION
 postgres=# select * from pg_memorycontext;
             memorycontextname            | count | totalsize 
 -----------------------------------------+-------+-----------
